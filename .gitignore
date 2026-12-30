@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Builds
+.next/
+out/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Vercel / env
+.vercel/
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Mobile native build outputs
+mobile/android/
+mobile/ios/
+.expo/
+
+# Reference template and old archive
+nexora-v1.0.0/
+*.tar.gz
+livrable/
